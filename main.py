@@ -1,16 +1,10 @@
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
-
 import pickle 
 import pandas as pd
-
 from schema.user_input import UserInput
-
 from config.city_tier import tier_1_cities, tier_2_cities
-
 from model.predict import predict_output,model, MODEL_VERSION
-
-
 
 #now we will create a fast api app object
 
@@ -66,4 +60,5 @@ def predict_premium(data: UserInput): #yaha pe ek function create kiya by the na
     except Exception as e: #--- ham use gracefully handle kar payenge iss tarah se.
         return JSONResponse(status_code=500, content=str(e))
 
-'''THAT'S IT, THIS IS OUR ML MODEL '''
+'''THAT'S IT, THIS IS OUR ML MODEL'''
+'''THIS IS SOME CRAZY MING OF OPENING THE MAC AND EDITING ANYTHING JUST FOR THE SAKE OF SOME GREEN DOTS 😭"
